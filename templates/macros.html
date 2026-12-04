@@ -1,0 +1,21 @@
+{% macro icon(name, size=20) -%}
+<svg width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="{{ url_for('static',filename='icons.svg') }}#{{ name }}"></use></svg>
+{%- endmacro %}
+{% macro field(key,label,type='text',required=false,value='',placeholder='',options=[],extra='') %}
+<label class="field" for="f-{{ key }}"><span>{{ label }}{% if required %}<span class="req" aria-hidden="true"> *</span>{% endif %}</span>
+{% if type=='textarea' %}<textarea id="f-{{ key }}" name="{{ key }}" maxlength="4000" rows="2" placeholder="{{ placeholder }}" aria-describedby="err-{{ key }}">{{ value }}</textarea>
+{% elif type=='select' %}<select id="f-{{ key }}" name="{{ key }}" {% if required %}required{% endif %} aria-describedby="err-{{ key }}">
+{% for v,title in options %}<option value="{{ v }}" {% if value|string==v|string %}selected{% endif %}>{{ title }}</option>{% endfor %}</select>
+{% else %}<input id="f-{{ key }}" name="{{ key }}" type="{{ type }}" value="{{ value }}" placeholder="{{ placeholder }}" {% if required %}required{% endif %} {% if type=='number' %}min="0.000001" max="10000000" step="0.000001"{% elif type=='text' %}maxlength="200"{% endif %} aria-describedby="err-{{ key }}">
+{% endif %}<small class="field-error" id="err-{{ key }}"></small></label>
+{% endmacro %}
+{% macro avatar(m, index=0) %}<span aria-hidden="true" class="avatar color{{ index % 6 }}">{{ m.name[:1]|upper }}</span>{% endmacro %}
+{% macro projectfields(p={}) %}
+{{ field('name','Project name',required=true,value=p.name|default(''),placeholder='e.g. Data Mining Project') }}
+{{ field('course','Course',value=p.course|default(''),placeholder='e.g. CSC 240') }}
+{{ field('due_date','Project deadline','date',true,p.due_date|default('')) }}
+{{ field('description','Description','textarea',value=p.description|default(''),placeholder='What will the team deliver?') }}
+{% endmacro %}
+{% macro teamlist(members) %}
+{% for m in members %}<div class="person">{{ avatar(m,loop.index0) }}<div><strong>{{ m.name }}</strong><small>{{ m.role or 'Team member' }}</small></div></div>{% else %}<p class="muted">Add your first team member to start assigning tasks.</p>{% endfor %}
+{% endmacro %}

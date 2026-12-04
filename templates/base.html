@@ -1,0 +1,17 @@
+{% from 'macros.html' import icon %}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Workspace{% endblock %} · FairTeam</title><link rel="icon" href="{{ url_for('static',filename='mark.svg') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='app.css') }}"><script defer src="{{ url_for('static',filename='app.js') }}"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<aside class="sidebar"><a class="brand" href="/"><img src="/static/mark.svg" alt="" width="36" height="36">FairTeam</a>
+<div class="nav-label">WORKSPACE</div><nav aria-label="Workspace">
+{% set active_id = project.id if project else (projects[0].id if projects is defined and projects else none) %}
+{% for label,key,symbol in [('Projects','projects','folder'),('Tasks','tasks','tasks'),('Team','team','team'),('Analytics','analytics','chart')] %}
+{% if key=='projects' or active_id %}<a class="nav-link {{ 'active' if page==key or (page=='settings' and key=='projects') }}" href="{{ '/' if key=='projects' else '/projects/%s/%s'|format(active_id,key) }}" {% if page==key %}aria-current="page"{% endif %}>{{ icon(symbol) }}{{ label }}</a>{% endif %}{% endfor %}</nav>
+<div class="side-bottom"><a href="/showcase/">{{ icon('book',18) }} Project showcase</a><div class="workspace-foot"><i></i> Local workspace</div></div></aside>
+<div class="workspace"><header class="topbar"><div class="crumb">{{ icon('grid',17) }} <a href="/">Workspace</a><span>/</span><strong>{{ project.name if project else 'Projects' }}</strong></div>
+{% if project %}<a class="toplink" href="/projects/{{ project.id }}/settings">{{ icon('settings',16) }} Project settings</a>{% else %}<span class="toplink">CSC 211 · Human-Computer Interaction</span>{% endif %}</header>
+<main id="main">{% block content %}{% endblock %}</main></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-message"><div class="dialog-icon">{{ icon('transfer',25) }}</div><h2 id="dialog-title">Confirm change</h2><p id="dialog-message"></p><div class="actions"><button class="button secondary" id="cancel-action" autofocus>Cancel</button><button class="button primary" id="confirm-action">Confirm</button></div><p class="form-error" role="alert"></p></dialog>
+</body></html>

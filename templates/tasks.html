@@ -1,0 +1,17 @@
+{% extends 'base.html' %}{% from 'macros.html' import field,avatar,icon %}{% block title %}Tasks{% endblock %}
+{% block content %}<div class="eyebrow">PROJECT WORKSPACE</div><div class="page-head"><div><h1>Tasks</h1><p>Plan the work, assign an owner and keep progress up to date.</p></div></div>
+<div class="split tasks-grid"><section><div class="section-head"><h2>Task list</h2><span class="count">{{ tasks|length }}</span></div>
+<div class="filters"><label>Owner<select id="filter-owner"><option value="">All members</option>{% for m in members %}<option value="{{ m.id }}">{{ m.name }}</option>{% endfor %}</select></label>
+<label>Status<select id="filter-status"><option value="">All statuses</option>{% for s in ['Not Started','In Progress','Completed'] %}<option>{{ s }}</option>{% endfor %}</select></label></div>
+{% for t in tasks %}<article class="card task-card" data-owner="{{ t.assigned_member_id }}" data-status="{{ t.status }}"><div class="line"><h3>{{ t.name }}</h3><span class="badge {{ {'Completed':'green','In Progress':'blue','Not Started':'gray'}[t.status] }}">{{ t.status }}</span></div>
+{% if t.description %}<p>{{ t.description }}</p>{% endif %}<div class="facts"><span>{{ icon('user',15) }} {{ owners[t.assigned_member_id].name }}</span><span>{{ t.estimated_hours|num }} h · {{ t.difficulty }}</span><span>{{ icon('calendar',15) }} {{ t.due_date }}</span></div>
+<div class="task-foot"><span>{{ t.required_skills or 'Any skill set' }}</span><div><button class="edit-link" aria-label="Edit {{ t.name }}" data-edit='{{ t|tojson }}'>Edit</button><button class="edit-link danger" aria-label="Delete {{ t.name }}" data-action="delete" data-name="{{ t.name }}" data-url="/api/projects/{{ project.id }}/tasks/{{ t.id }}">Delete</button></div></div></article>{% endfor %}
+<div class="card empty" id="empty-tasks" {% if tasks %}hidden{% endif %}>{{ 'No tasks match these filters.' if tasks else 'No tasks yet. Save the first task to see it here.' }}</div></section>
+<section class="card form-card"><h2 data-form-title>Add new task</h2>
+{% if members %}<form data-api="/api/projects/{{ project.id }}/tasks" data-editor="task" data-success="Task saved.">
+{{ field('name','Task name',required=true,placeholder='e.g. Debug and Test') }}{{ field('description','Description','textarea',placeholder='What needs to be done?') }}
+<div class="pair">{{ field('estimated_hours','Estimated hours','number',true,placeholder='2') }}{{ field('difficulty','Difficulty','select',true,'Medium',options=[('Low','Low'),('Medium','Medium'),('High','High')]) }}</div>
+{{ field('due_date','Deadline','date',true) }}{% set options=[('','Select a member')] %}{% for m in members %}{% set _=options.append((m.id,m.name)) %}{% endfor %}{{ field('assigned_member_id','Assigned member','select',true,options=options) }}
+{{ field('required_skills','Required skills',placeholder='e.g. programming, testing') }}{{ field('status','Task status','select',value='Not Started',options=[('Not Started','Not Started'),('In Progress','In Progress'),('Completed','Completed')]) }}
+<p class="form-error" role="alert"></p><div class="actions"><button class="button primary" data-save>Save Task</button><button type="button" class="button secondary" data-cancel-edit hidden>Cancel</button></div></form>
+{% else %}<p>Add a team member before assigning a task.</p><a class="button primary" href="/projects/{{ project.id }}/team">Add Member</a>{% endif %}</section></div>{% endblock %}
