@@ -1,0 +1,16 @@
+flowchart TD
+  I{Is the project unbalanced?} -->|No| X[No transfer]
+  I -->|Yes| C[Find unfinished tasks on a heavier owner]
+  C --> S[Require a lighter recipient with all required skills]
+  S --> N[Simulate each eligible move without saving it]
+  N --> F[Keep moves with a strictly smaller gap]
+  F -->|None| X
+  F -->|Candidates| K[Rank by gap reduction, deadline, task ID and member ID]
+  K --> R[Show best suggestion and predictions]
+  R -->|Keep current tasks| U[Leave database unchanged]
+  R -->|Apply| D{Confirm?}
+  D -->|Cancel| U
+  D -->|Yes| V[Begin write transaction and revalidate]
+  V -->|Stale or invalid| B[Roll back]
+  V -->|Current| A[Update one owner, add history and advance revision]
+  A --> Q[Commit and recalculate workload]

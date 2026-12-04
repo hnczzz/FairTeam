@@ -1,0 +1,7 @@
+flowchart LR
+  U[Student] <--> B[Browser: rendered HTML, CSS, JavaScript]
+  B <-->|Pages and JSON| A[Flask routes, Jinja, validation]
+  A <--> W[Workload engine]
+  A <--> R[Reassignment engine]
+  R -->|Simulate| W
+  A <-->|Read or transact| D[(SQLite)]

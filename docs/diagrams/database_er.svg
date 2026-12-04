@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="885" viewBox="0 0 1200 885" role="img" aria-label="SQLite entity relationships">
+<title>SQLite entity relationships</title><rect width="100%" height="100%" fill="white"/>
+<polyline points="466,150 466,195 244,195 244,251" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="244.00,251.00 249.20,240.00 238.80,240.00" fill="#566e86"/>
+<polyline points="735,150 735,195 944,195 944,251" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="944.00,251.00 949.20,240.00 938.80,240.00" fill="#566e86"/>
+<polyline points="495,360 705,360" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="705.00,360.00 694.00,354.80 694.00,365.20" fill="#566e86"/>
+<polyline points="245,493 245,654 349,654" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="349.00,654.00 338.00,648.80 338.00,659.20" fill="#566e86"/>
+<polyline points="944,493 944,654 849,654" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="849.00,654.00 860.00,659.20 860.00,648.80" fill="#566e86"/>
+<polyline points="844,80 1162,80 1162,747 849,747" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="849.00,747.00 860.00,752.20 860.00,741.80" fill="#566e86"/>
+<rect x="349" y="16" width="495" height="134" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="367" y="48" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">projects</text>
+<text x="367" y="78" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">PK id  •  name, course, description</text>
+<text x="367" y="105" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">due_date, is_demo, revision</text>
+<text x="367" y="132" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">created_at, updated_at</text>
+<rect x="14" y="251" width="481" height="242" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="32" y="283" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">members</text>
+<text x="32" y="313" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">PK  id</text>
+<text x="32" y="340" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">FK  project_id → projects.id</text>
+<text x="32" y="367" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">name, role, skills, created_at</text>
+<text x="32" y="394" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">UNIQUE (project_id, id)</text>
+<rect x="705" y="251" width="449" height="242" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="723" y="283" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">tasks</text>
+<text x="723" y="313" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#314860">PK id  •  FK project_id</text>
+<text x="723" y="340" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#314860">FK  (project_id, assigned_member_id)</text>
+<text x="723" y="367" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#314860">name, description, status, due_date</text>
+<text x="723" y="394" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#314860">estimated_hours, difficulty, required_skills</text>
+<text x="723" y="421" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#314860">created_at, updated_at</text>
+<rect x="349" y="554" width="500" height="268" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="367" y="586" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">reassignment_history</text>
+<text x="367" y="616" font-family="Arial, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#314860">PK id  •  FK project_id</text>
+<text x="367" y="643" font-family="Arial, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#314860">FK  task_id (nullable after task deletion)</text>
+<text x="367" y="670" font-family="Arial, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#314860">FK  (project_id, previous_owner_id)</text>
+<text x="367" y="697" font-family="Arial, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#314860">FK  (project_id, new_owner_id)</text>
+<text x="367" y="724" font-family="Arial, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#314860">task_name, previous_owner_name, new_owner_name</text>
+<text x="367" y="751" font-family="Arial, sans-serif" font-size="18.5" font-weight="400" text-anchor="start" fill="#314860">previous_workload_gap, new_workload_gap, created_at</text>
+<text x="247" y="230" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">1 : many</text>
+<text x="950" y="230" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">1 : many</text>
+<text x="600" y="337" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#314860">owner  1 : many</text>
+<text x="227" y="550" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#314860">old / new owner</text>
+<text x="227" y="578" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#314860">1 : many</text>
+<text x="970" y="544" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">task</text>
+<text x="968" y="570" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">0..1 : many</text>
+<text x="880" y="725" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">project  1 : many</text>
+<text x="17" y="863" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">Arrows run from the referenced parent to the child. Each transfer stores a snapshot of its task and both owner names.</text>
+</svg>

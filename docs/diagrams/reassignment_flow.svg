@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Reassignment review and confirmation">
+<title>Reassignment review and confirmation</title><rect width="100%" height="100%" fill="white"/>
+<polyline points="364,91 421,91" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="421.00,91.00 410.00,85.80 410.00,96.20" fill="#566e86"/>
+<polyline points="767,91 820,91" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="820.00,91.00 809.00,85.80 809.00,96.20" fill="#566e86"/>
+<polyline points="994,152 994,252" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="994.00,252.00 999.20,241.00 988.80,241.00" fill="#566e86"/>
+<polyline points="819,306 768,306" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="768.00,306.00 779.00,311.20 779.00,300.80" fill="#566e86"/>
+<polyline points="421,306 365,306" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="365.00,306.00 376.00,311.20 376.00,300.80" fill="#566e86"/>
+<polyline points="195,368 195,480" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="195.00,480.00 200.20,469.00 189.80,469.00" fill="#566e86"/>
+<polyline points="364,532 421,532" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="421.00,532.00 410.00,526.80 410.00,537.20" fill="#566e86"/>
+<polyline points="767,532 821,532" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="821.00,532.00 810.00,526.80 810.00,537.20" fill="#566e86"/>
+<rect x="14" y="30" width="350" height="122" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="32" y="62" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Check the project</text>
+<text x="32" y="92" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Read its current workload.</text>
+<text x="32" y="119" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Continue when the gap ≥ 20.</text>
+<rect x="421" y="30" width="346" height="122" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="439" y="62" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Find candidates</text>
+<text x="439" y="92" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Use unfinished tasks. Choose</text>
+<text x="439" y="119" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">a lighter owner with every skill.</text>
+<rect x="820" y="30" width="365" height="122" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="838" y="62" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Simulate one transfer</text>
+<text x="838" y="92" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Compare the predicted gap</text>
+<text x="838" y="119" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">against the current gap.</text>
+<rect x="820" y="251" width="365" height="117" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="838" y="283" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Rank improvements</text>
+<text x="838" y="313" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Largest drop, earliest deadline,</text>
+<text x="838" y="340" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">then task ID and member ID.</text>
+<rect x="421" y="251" width="346" height="117" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="439" y="283" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Review the best move</text>
+<text x="439" y="313" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Show both owners and the</text>
+<text x="439" y="340" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">predicted workload changes.</text>
+<rect x="14" y="251" width="350" height="117" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="32" y="283" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Ask for confirmation</text>
+<text x="32" y="313" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Apply opens a dialog.</text>
+<text x="32" y="340" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Cancel returns to the proposal.</text>
+<rect x="14" y="480" width="350" height="115" rx="12" fill="#fff4df" stroke="#b7c8d7" stroke-width="2"/>
+<text x="32" y="512" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Confirm the transfer</text>
+<text x="32" y="542" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Recheck revision, task, owners,</text>
+<text x="32" y="569" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">skills and improvement.</text>
+<rect x="421" y="480" width="346" height="115" rx="12" fill="#fff4df" stroke="#b7c8d7" stroke-width="2"/>
+<text x="439" y="512" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Update atomically</text>
+<text x="439" y="542" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Change the owner and append</text>
+<text x="439" y="569" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">history, or roll back both.</text>
+<rect x="821" y="480" width="364" height="115" rx="12" fill="#fff4df" stroke="#b7c8d7" stroke-width="2"/>
+<text x="839" y="512" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Refresh the workload</text>
+<text x="839" y="542" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Show the new shares, gap</text>
+<text x="839" y="569" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">and project status.</text>
+<text x="982" y="204" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#314860">Keep smaller gaps</text>
+<text x="599" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#314860">Keep Current Tasks leaves</text>
+<text x="599" y="435" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#314860">ownership unchanged.</text>
+<text x="980" y="394" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#314860">No improving candidate</text>
+<text x="980" y="419" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#314860">ends the search.</text>
+<text x="208" y="437" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">After explicit approval</text>
+</svg>

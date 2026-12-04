@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="505" viewBox="0 0 1190 505" role="img" aria-label="Workload calculation and threshold">
+<title>Workload calculation and threshold</title><rect width="100%" height="100%" fill="white"/>
+<polyline points="360,92 417,92" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="417.00,92.00 406.00,86.80 406.00,97.20" fill="#566e86"/>
+<polyline points="760,92 810,92" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="810.00,92.00 799.00,86.80 799.00,97.20" fill="#566e86"/>
+<polyline points="975,153 975,258" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="975.00,258.00 980.20,247.00 969.80,247.00" fill="#566e86"/>
+<polyline points="810,313 760,313" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="760.00,313.00 771.00,318.20 771.00,307.80" fill="#566e86"/>
+<polyline points="417,313 360,313" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="360.00,313.00 371.00,318.20 371.00,307.80" fill="#566e86"/>
+<rect x="16" y="29" width="344" height="124" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="34" y="61" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Read one project</text>
+<text x="34" y="91" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Include every member and</text>
+<text x="34" y="118" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">all assigned tasks.</text>
+<rect x="417" y="29" width="343" height="124" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="435" y="61" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Calculate task effort</text>
+<text x="435" y="91" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Hours × weight</text>
+<text x="435" y="118" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Low 1  /  Medium 1.5  /  High 2</text>
+<rect x="810" y="29" width="361" height="124" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="828" y="61" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Add effort</text>
+<text x="828" y="91" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Sum by owner, including zero.</text>
+<text x="828" y="118" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Then sum the team total.</text>
+<rect x="810" y="259" width="361" height="133" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="828" y="291" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Calculate shares and gap</text>
+<text x="828" y="321" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Share = 100 × member ÷ team.</text>
+<text x="828" y="348" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Gap = largest − smallest share.</text>
+<text x="828" y="375" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">A zero total gives a zero gap.</text>
+<rect x="417" y="259" width="343" height="133" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="435" y="291" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Choose the status</text>
+<text x="435" y="321" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">No tasks or just one member?</text>
+<text x="435" y="348" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Explain the limited comparison.</text>
+<text x="435" y="375" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Otherwise warn for a gap ≥ 20.</text>
+<rect x="16" y="259" width="344" height="133" rx="12" fill="#fff4df" stroke="#b7c8d7" stroke-width="2"/>
+<text x="34" y="291" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Display the result</text>
+<text x="34" y="321" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Show member bars, rounded</text>
+<text x="34" y="348" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">shares and the status.</text>
+<text x="24" y="460" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">The comparison uses the unrounded gap. Task completion appears separately from workload.</text>
+</svg>

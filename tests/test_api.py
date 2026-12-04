@@ -58,6 +58,27 @@ def test_new_project_lifecycle(app):
     assert write(c,"DELETE",item,{}).status_code == 204
     assert c.get(item).status_code == 404
     assert c.get(base+"/workload").json["state"] == "empty"
+    # Build a fresh study scenario from an empty task list, then complete UC2/UC3.
+    for title, index, hours, difficulty, status in [
+        ("Implementation",0,5,"Low","Completed"), ("Proofread",0,2,"Medium","Not Started"),
+        ("Charts",1,2,"Low","Completed"),
+    ]:
+        data = {**TASK,"name":title,"assigned_member_id":owners[index],"estimated_hours":hours,
+                "difficulty":difficulty,"status":status,"required_skills":"writing"}
+        assert write(c,"POST",tasks,data).status_code == 201
+    initial_tasks = c.get(tasks).json
+    assert c.get(base+"/workload").json["gap"] == 60
+    proposed = approval(c,base)
+    assert proposed["task_name"] == "Proofread"
+    assert write(c,"POST",base+"/suggestion/apply",{**proposed,"confirmed":False}).status_code == 400
+    assert c.get(tasks).json == initial_tasks and not c.get(base+"/reassignment-history").json
+    accepted = write(c,"POST",base+"/suggestion/apply",approval(c,base))
+    assert accepted.json["workload"]["gap"] == 0 and accepted.json["workload"]["state"] == "balanced"
+    assert write(c,"POST","/api/demo/reset",{"confirmed":True}).status_code == 200
+    restarted = create_app({"DATABASE":app.config["DATABASE"]}).test_client()
+    assert restarted.get(base+"/workload").json["gap"] == 0
+    assert len(restarted.get(base+"/reassignment-history").json) == 1
+    assert len(restarted.get(tasks).json) == 3
 
 
 @pytest.mark.parametrize("field,value", [("name","  "),("estimated_hours",0),("estimated_hours",-1),("estimated_hours","NaN"),

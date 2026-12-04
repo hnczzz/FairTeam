@@ -1,0 +1,58 @@
+erDiagram
+  %% members(project_id,id) is unique. Task ownership references this pair.
+  %% Both member references in reassignment_history use the same composite key.
+  %% Removing a task sets history.task_id to NULL and preserves its name snapshot.
+  %% A partial unique index permits one demo project.
+  PROJECTS ||--o{ MEMBERS : contains
+  PROJECTS ||--o{ TASKS : contains
+  PROJECTS ||--o{ REASSIGNMENT_HISTORY : logs
+  MEMBERS ||--o{ TASKS : owns
+  MEMBERS ||--o{ REASSIGNMENT_HISTORY : previous_owner
+  MEMBERS ||--o{ REASSIGNMENT_HISTORY : new_owner
+  TASKS o|--o{ REASSIGNMENT_HISTORY : recorded_task
+  PROJECTS {
+    integer id PK
+    text name
+    text course
+    text description
+    text due_date
+    integer is_demo
+    integer revision
+    text created_at
+    text updated_at
+  }
+  MEMBERS {
+    integer id PK
+    integer project_id FK
+    text name
+    text role
+    text skills
+    text created_at
+  }
+  TASKS {
+    integer id PK
+    integer project_id FK
+    integer assigned_member_id FK
+    text name
+    text description
+    real estimated_hours
+    text difficulty
+    text required_skills
+    text due_date
+    text status
+    text created_at
+    text updated_at
+  }
+  REASSIGNMENT_HISTORY {
+    integer id PK
+    integer project_id FK
+    integer task_id FK
+    text task_name
+    integer previous_owner_id FK
+    integer new_owner_id FK
+    text previous_owner_name
+    text new_owner_name
+    real previous_workload_gap
+    real new_workload_gap
+    text created_at
+  }

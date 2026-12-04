@@ -71,3 +71,9 @@ def test_ranking_prioritizes_improvement_then_deadline_then_ids():
 @pytest.mark.parametrize("tasks", [[task(1,1,5)], [task(1,1,6),task(2,2,3,status="Completed")], [task(1,1,3),task(2,2,3)], [], [task(1,1,5,status="Completed")]])
 def test_no_improving_move(tasks):
     assert recommend([member(1),member(2)],tasks,0) is None
+
+
+def test_unknown_owner_is_ineligible_in_detached_input():
+    members = [member(1), member(2)]
+    valid = [task(1, 1, 6, status="Completed"), task(2, 1, 2)]
+    assert recommend(members, valid + [task(3, 999, 12)], 4) == recommend(members, valid, 4)

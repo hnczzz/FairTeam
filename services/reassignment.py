@@ -8,11 +8,12 @@ def skill_set(text):
 
 
 def recommend(members, tasks, revision):
+    by_id = {m["id"]: m for m in members}
+    tasks = [task for task in tasks if task["assigned_member_id"] in by_id]
     points, _ = totals(members, tasks)
     before = gap(points)
     if len(members) < 2 or before < 20:
         return None
-    by_id = {m["id"]: m for m in members}
     skills = {m["id"]: skill_set(m["skills"]) for m in members}
     best = None
     best_rank = None

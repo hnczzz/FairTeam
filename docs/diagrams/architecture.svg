@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-label="FairTeam application architecture">
+<title>FairTeam application architecture</title><rect width="100%" height="100%" fill="white"/>
+<polyline points="185,84 255,84" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="255.00,84.00 244.00,78.80 244.00,89.20" fill="#566e86"/>
+<polygon points="185.00,84.00 196.00,89.20 196.00,78.80" fill="#566e86"/>
+<polyline points="600,84 670,84" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="670.00,84.00 659.00,78.80 659.00,89.20" fill="#566e86"/>
+<polygon points="600.00,84.00 611.00,89.20 611.00,78.80" fill="#566e86"/>
+<polyline points="810,153 810,247" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="810.00,247.00 815.20,236.00 804.80,236.00" fill="#566e86"/>
+<polygon points="810.00,153.00 804.80,164.00 815.20,164.00" fill="#566e86"/>
+<polyline points="742,153 742,193 430,193 430,247" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="430.00,247.00 435.20,236.00 424.80,236.00" fill="#566e86"/>
+<polygon points="742.00,153.00 736.80,164.00 747.20,164.00" fill="#566e86"/>
+<polyline points="980,84 1080,84 1080,247" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1080.00,247.00 1085.20,236.00 1074.80,236.00" fill="#566e86"/>
+<polygon points="980.00,84.00 991.00,89.20 991.00,78.80" fill="#566e86"/>
+<polyline points="658,306 587,306" fill="none" stroke="#566e86" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="587.00,306.00 598.00,311.20 598.00,300.80" fill="#566e86"/>
+<rect x="14" y="31" width="170" height="107" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="32" y="63" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Student</text>
+<text x="32" y="93" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Enter tasks</text>
+<text x="32" y="120" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Review moves</text>
+<rect x="256" y="24" width="344" height="128" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="274" y="56" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Browser</text>
+<text x="274" y="86" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">HTML from Jinja templates</text>
+<text x="274" y="113" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">CSS and JavaScript</text>
+<rect x="670" y="24" width="310" height="128" rx="12" fill="#ecf3fb" stroke="#b7c8d7" stroke-width="2"/>
+<text x="688" y="56" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Flask application</text>
+<text x="688" y="86" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Serve pages and JSON</text>
+<text x="688" y="113" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Validate each write</text>
+<rect x="255" y="248" width="332" height="112" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="273" y="280" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Workload engine</text>
+<text x="273" y="310" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Calculate effort, shares</text>
+<text x="273" y="337" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">and the workload gap</text>
+<rect x="658" y="248" width="285" height="112" rx="12" fill="#eaf5ef" stroke="#b7c8d7" stroke-width="2"/>
+<text x="676" y="280" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">Reassignment engine</text>
+<text x="676" y="310" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Simulate transfers</text>
+<text x="676" y="337" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">and rank candidates</text>
+<rect x="990" y="248" width="198" height="112" rx="12" fill="#fff4df" stroke="#b7c8d7" stroke-width="2"/>
+<text x="1008" y="280" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162840">SQLite</text>
+<text x="1008" y="310" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">Projects, team,</text>
+<text x="1008" y="337" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#314860">tasks and history</text>
+<text x="432" y="179" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">calculate</text>
+<text x="822" y="204" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">review / apply</text>
+<text x="987" y="63" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#314860">read / write</text>
+<text x="594" y="288" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#314860">uses</text>
+</svg>

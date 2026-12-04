@@ -1,0 +1,14 @@
+flowchart TD
+  P[Read all project members and all assigned tasks] --> E[Task effort = hours × difficulty weight]
+  E --> M[Sum effort for every member, including zero]
+  M --> T[Sum team effort]
+  T --> S[Share = 100 × member effort ÷ team effort, or zero if team effort is zero]
+  S --> G[Gap = largest share minus smallest share]
+  G --> A{At least one task and two members?}
+  A -->|No| I[Show the appropriate empty or single-member state]
+  A -->|Yes| D{Unrounded gap at least 20 percentage points?}
+  D -->|Yes| W[Show warning]
+  D -->|No| B[Show balanced status]
+  W --> V[Display shares and workload bars]
+  B --> V
+  I --> V
