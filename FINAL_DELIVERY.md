@@ -47,7 +47,7 @@ Local application: http://127.0.0.1:5000/. Local showcase: http://127.0.0.1:5000
 “Debug and Test” is 2 hours at Medium difficulty, or 3 points. The original 35-point gap triggers the warning. After confirmation the gap is 15 points and the dashboard displays “Workload is balanced.” Total effort remains 20 points. The database records one transfer. [Before](docs/screenshots/04_workload_before.png) · [After](docs/screenshots/07_workload_after.png).
 
 ## 9. Technical Report Location
-[Editable Word implementation report](docs/FairTeam_Final_Report_Implementation.docx) and [Markdown implementation report](docs/final_report_implementation.md). Both include the implemented use cases, UI snapshots, development environment, front end, back end, database design, possible bonus case and software verification.
+The [editable Word implementation report](FairTeam_Final_Report_Implementation.docx) is in the project root, next to the README. The [Markdown edition](docs/final_report_implementation.md) can be read on GitHub. Both include the implemented use cases, UI snapshots, development environment, front end, back end, database design, possible bonus case and software verification.
 
 ## 10. Documentation Location
 [Architecture](docs/architecture.md) · [Database design](docs/database_design.md) · [JSON API](docs/api_documentation.md) · [Workload algorithm](docs/workload_algorithm.md) · [Reassignment algorithm](docs/reassignment_algorithm.md) · [Diagrams](docs/diagrams/) · [Test results](docs/test_results.md) · [Traceability matrix](docs/requirements_traceability.md) · [Grading checklist](GRADING_CHECKLIST.md) · [Design decisions](docs/design_decisions.md).

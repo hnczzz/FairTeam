@@ -1,6 +1,8 @@
 # FairTeam
 A smart assistant for group projects · University of Rochester · CSC 211 Human-Computer Interaction
 
+**[Final Report — Technical Implementation (Word)](FairTeam_Final_Report_Implementation.docx)** · [Read the report online](docs/final_report_implementation.md)
+
 FairTeam shows how much estimated work each member owns. Students create tasks, compare effort shares and approve or decline a skill-compatible transfer. The first launch creates the **Data Mining Project**, a repeatable four-person example.
 
 ## Launch on Windows
