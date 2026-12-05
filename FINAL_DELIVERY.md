@@ -53,7 +53,7 @@ Local application: http://127.0.0.1:5000/. Local showcase: http://127.0.0.1:5000
 [Architecture](docs/architecture.md) · [Database design](docs/database_design.md) · [JSON API](docs/api_documentation.md) · [Workload algorithm](docs/workload_algorithm.md) · [Reassignment algorithm](docs/reassignment_algorithm.md) · [Diagrams](docs/diagrams/) · [Test results](docs/test_results.md) · [Traceability matrix](docs/requirements_traceability.md) · [Grading checklist](GRADING_CHECKLIST.md) · [Design decisions](docs/design_decisions.md).
 
 ## 11. GitHub Status
-A local Git repository on branch main has commits. No remote is configured for the delivered repository. No project GitHub publication or Pages deployment was performed. The source ZIP contains the tracked project files; Git history is in the accompanying local project folder. [Repository publication instructions](README.md) describe how to connect the chosen destination. The repository bonus depends on the actual GitHub repository.
+The project is stored on the main branch of the private [hnczzz/FairTeam](https://github.com/hnczzz/FairTeam) repository. The local checkout tracks it as origin. The ZIP includes the tracked project files. The static showcase can be opened locally. GitHub Pages is not deployed.
 
 ## 12. Other Team Member Handoff
 Launch using section 4, open the demo and confirm **Reset Demo** before a new session. [Evaluation handoff](docs/evaluation_handoff.md) supplies neutral task goals, observation criteria, restart instructions and the exact locations for inserting real evaluation highlights and the actual video. [Original materials](docs/assets/original/) and [real screenshots](docs/screenshots/) are available separately. The team must confirm Liu's given-name spelling and the final individual contribution statements.
@@ -62,7 +62,7 @@ Launch using section 4, open the demo and confirm **Reset Demo** before a new se
 * **Technical issues.** No open critical failure in the accepted paths. This local single-instance prototype has no user accounts, remote collaboration, multi-task swaps or measurement of actual labor.
 * **Environment and verification limits.** The measured platform was Windows and Chrome. Cross-engine, physical-device and screen-reader evaluations remain open.
 * **Team work.** Recruit at least five real participants, run the study, analyze results and complete the evaluation-based conclusion. Record the demonstration and prepare/deliver the presentation. Insert the real media and results into the showcase.
-* **Submission.** Confirm names and contributions, create the actual GitHub repository if pursuing the bonus, finish the single team report and submit the required materials. No external submission or publication has been made.
+* **Submission.** Confirm names and contributions, check that the instructor can access the private GitHub repository, finish the single team report and submit the required materials. Course submission remains pending.
 
 ## 14. Final Acceptance Status
 | Mandatory feature group | Status | Evidence |
@@ -76,5 +76,5 @@ Launch using section 4, open the demo and confirm **Reset Demo** before a new se
 | Required views, functional navigation, forms, focus, success/error feedback, desktop/mobile layout | VERIFIED | Source inspection, browser interactions, keyboard skip link and dialog focus, field/API validation, 10 screenshots |
 | Local showcase, original prototypes, real application images, responsive navigation, launch directions and future insertion points | VERIFIED | 12 images and local asset/link checks in browser |
 | Implementation report, API/database/rules docs, four editable diagrams, test report, traceability, grading and evaluation handoff | VERIFIED | Document/asset audit and rendered Word report |
-| Local Git repository preparation | VERIFIED | Local commits and clean-clone acceptance |
-| Actual human study, real results, demo video, presentation and public GitHub/Pages | NOT IMPLEMENTED | Team-owned or publication-dependent work listed above |
+| GitHub repository and local Git history | VERIFIED | Private [hnczzz/FairTeam](https://github.com/hnczzz/FairTeam) repository, main branch and local commits |
+| Actual human study, real results, demo video, presentation and Pages deployment | NOT IMPLEMENTED | Team-owned or publication-dependent work listed above |

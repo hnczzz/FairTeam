@@ -64,7 +64,12 @@ This is a single local classroom workspace. Opening an existing project implemen
 * **Stale suggestion.** Close the dialog and reload Analytics. Review the new prediction before approving it.
 * **Testing repeatedly.** Use the demo or a separately selected test database. Custom projects persist across restarts.
 
-## GitHub handoff
-If you work from the ZIP, extract it first. In the extracted folder, initialize history with `git init -b main`, `git add .` and `git commit -m "Import FairTeam technical delivery"`. The original local repository already has history and can skip this step.
+## Get the source from GitHub
+The course project is available to authorized collaborators in the private [hnczzz/FairTeam](https://github.com/hnczzz/FairTeam) repository. Clone the main branch and use the setup commands above from the repository root.
 
-The delivered project is a local Git repository on branch `main`. To publish after the team selects a destination and approves the included original design assets, create an empty GitHub repository and copy its clone URL. From this folder run `git remote add origin YOUR_COPIED_CLONE_URL`, `git remote -v` and `git push -u origin main`. Replace the placeholder with the real URL. In GitHub Pages choose the main branch and `/docs` for the static showcase if desired. Add the verified repository and website URLs to the showcase and grading checklist. Flask runs separately. Keep study records outside the repository.
+~~~sh
+git clone https://github.com/hnczzz/FairTeam.git
+cd FairTeam
+~~~
+
+The delivery ZIP contains the same tracked source files. To use the static showcase locally, open `docs/index.html`. Keep participant records outside the repository.

@@ -15,6 +15,6 @@ The final exam assigns 70% to the team report, 20% to media and 10% to the prese
 | Conclusion and future work based on findings | 5% | Technical limitations recorded; evaluation findings require actual study | PENDING TEAM |
 | Showcase website | 10% | [Static website](docs/index.html), [site screenshot](docs/screenshots/09_project_showcase.png), original designs, working app screenshots and instructions | Local site VERIFIED. Real video and evaluation highlights still required for full website credit |
 | Demo video | 10% | Insertion point in showcase and handoff | PENDING TEAM: record/edit actual 2–3 minute demonstration |
-| GitHub project repository | 5% bonus | Local Git source prepared; [publication instructions](README.md) | PENDING publication and real repository URL |
+| GitHub project repository | 5% bonus | Private project repository [hnczzz/FairTeam](https://github.com/hnczzz/FairTeam), source and documentation on `main` | VERIFIED repository created and uploaded. Team to check instructor access; bonus is instructor-assessed |
 | Final presentation | 10% | Working prototype available for demonstration | PENDING TEAM: slides, 8-minute talk, 2-minute Q&A, participation, upload and peer feedback |
 | Final team submission | Course requirement | Editable implementation portion and technical evidence delivered | PENDING TEAM: merge one team report, verify contributions, submit team materials |

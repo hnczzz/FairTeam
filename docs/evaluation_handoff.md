@@ -23,5 +23,5 @@ The final exam requires at least five actual participants and at least one task 
 * Original design images are under `docs/assets/original/`. Running application captures are under `docs/screenshots/`.
 * Edit the **Evaluation results** section of `docs/index.html` (id `evaluation`). Replace the placeholder with actual participant count, task completion, time, error observations, satisfaction and selected anonymized feedback. Place approved charts under `docs/assets/` and use relative paths.
 * At `id="demo-video"`, replace the text with the team's recorded 2–3 minute video or its verified link. Reopen the static site and check the video and results on desktop and mobile.
-* Confirm Liu's given name (“Alen” in the midterm report, “Alan” in the slides) and individual contributions before publishing. Enter the actual GitHub URL after a repository exists.
+* Confirm Liu's given name (“Alen” in the midterm report, “Alan” in the slides) and individual contributions before publishing. For source access, use the private [hnczzz/FairTeam](https://github.com/hnczzz/FairTeam) repository. Check that the intended reviewer has access before sharing the link.
 * Merge the [implementation section](final_report_implementation.md) into the one team report. Finish evaluation-based conclusions, presentation and final submission with the team.
